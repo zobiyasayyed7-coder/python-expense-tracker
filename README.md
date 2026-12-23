@@ -25,3 +25,16 @@ python tracker.py
 
 ## Purpose
 This project was developed as part of the EdVyro Python Development Task 1.
+## Screenshots
+
+### 1. Adding an Expense
+![Add Expense](add-expense.png)
+
+### 2. Input Validation
+![Validation](Validation%20.png)
+
+### 3. List of Expenses
+![List Expenses](List%20-%20Expenses.png)
+
+### 4. Monthly Summary
+![Monthly Summary](Monthly%20Summary%20.png)
